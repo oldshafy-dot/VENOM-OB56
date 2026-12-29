@@ -1,0 +1,27 @@
+[1;31m> [1;3;39mMaking all for library FFPanel5656…[m
+[0;32m==> [1;39mCompiling AppLanguage.mm (arm64)…[m
+[0;32m==> [1;39mCompiling load/load.mm (arm64)…[m
+[0;32m==> [1;39mCompiling load/imguiload.mm (arm64)…[m
+[0;32m==> [1;39mCompiling load/StreamerModeProtect.mm (arm64)…[m
+[0;32m==> [1;39mCompiling RequireESP/AddressResolver.mm (arm64)…[m
+[0;32m==> [1;39mCompiling Esp_Full.mm (arm64)…[m
+[0;32m==> [1;39mCompiling PanelIdentity.cpp (arm64)…[m
+[0;32m==> [1;39mCompiling RequireESP/Runtime.mm (arm64)…[m
+[0;32m==> [1;39mCompiling PanelChannel.mm (arm64)…[m
+[0;32m==> [1;39mCompiling menu.mm (arm64)…[m
+[0;32m==> [1;39mCompiling LIB/IMGUI/imgui_draw.cpp (arm64)…[m
+[0;32m==> [1;39mCompiling LIB/IMGUI/imgui_tables.cpp (arm64)…[m
+[0;32m==> [1;39mCompiling LIB/IMGUI/imgui.cpp (arm64)…[m
+[0;32m==> [1;39mCompiling LIB/IMGUI/imgui_impl_metal.mm (arm64)…[m
+[0;32m==> [1;39mCompiling LIB/IMGUI/imgui_widgets.cpp (arm64)…[m
+[0;32m==> [1;39mCompiling AppLanguage.cpp (arm64)…[m
+[0;33m==> [1;39mLinking library FFPanel5656 (arm64)…[m
+ld: warning: static initializer found in '/home/runner/work/VENOM-OB56/VENOM-OB56/.theos/obj/arm64/Esp_Full.mm.80b9ee91.o'. Use -no_inits to make this an error.  Use -no_warn_inits to suppress warning
+ld: warning: static initializer found in '/home/runner/work/VENOM-OB56/VENOM-OB56/.theos/obj/arm64/menu.mm.80b9ee91.o'. Use -no_inits to make this an error.  Use -no_warn_inits to suppress warning
+ld: warning: static initializer found in '/home/runner/work/VENOM-OB56/VENOM-OB56/.theos/obj/arm64/load/load.mm.80b9ee91.o'. Use -no_inits to make this an error.  Use -no_warn_inits to suppress warning
+ld: warning: static initializer found in '/home/runner/work/VENOM-OB56/VENOM-OB56/.theos/obj/arm64/load/StreamerModeProtect.mm.80b9ee91.o'. Use -no_inits to make this an error.  Use -no_warn_inits to suppress warning
+ld: warning: static initializer found in '/home/runner/work/VENOM-OB56/VENOM-OB56/.theos/obj/arm64/RequireESP/AddressResolver.mm.80b9ee91.o'. Use -no_inits to make this an error.  Use -no_warn_inits to suppress warning
+ld: warning: static initializer found in '/home/runner/work/VENOM-OB56/VENOM-OB56/.theos/obj/arm64/LIB/IMGUI/imgui.cpp.80b9ee91.o'. Use -no_inits to make this an error.  Use -no_warn_inits to suppress warning
+[0;34m==> [1;39mGenerating debug symbols for FFPanel5656…[m
+[0;34m==> [1;39mStripping FFPanel5656 (arm64)…[m
+[0;34m==> [1;39mSigning FFPanel5656…[m
