@@ -1,4 +1,4 @@
-# FF Panel 5656 — Monite OB56, local build
+# AIMCORE — Monite OB56, local build
 
 This project updates the supplied monite source for the previously supplied
 OB56 UnityFramework and global-metadata.dat. The activation server, key/UDID
